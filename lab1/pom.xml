@@ -47,6 +47,8 @@
 </manifest>
 </archive>
 <finalName>HadoopFileStatus</finalName>
+<finalName>ReadHDFS</finalName>
+<finalName>WriteHDFS</finalName>
 </configuration>
 </plugin>
 </plugins>
